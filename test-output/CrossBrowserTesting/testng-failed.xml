@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [CrossBrowserTesting]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Edge(failed)">
+    <parameter name="Os" value="Windows"/>
+    <parameter name="browser" value="Edge"/>
+    <classes>
+      <class name="testCases.TC001_Userlogin">
+        <methods>
+          <include name="tearDown"/>
+          <include name="Verify_userlogin"/>
+          <include name="setup"/>
+          <include name="Verify_logo"/>
+        </methods>
+      </class> <!-- testCases.TC001_Userlogin -->
+    </classes>
+  </test> <!-- Edge(failed) -->
+  <test thread-count="5" name="Firefox(failed)">
+    <parameter name="Os" value="Windows"/>
+    <parameter name="browser" value="Firefox"/>
+    <classes>
+      <class name="testCases.TC001_Userlogin">
+        <methods>
+          <include name="Verify_userlogin"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+          <include name="Verify_logo"/>
+        </methods>
+      </class> <!-- testCases.TC001_Userlogin -->
+    </classes>
+  </test> <!-- Firefox(failed) -->
+</suite> <!-- Failed suite [CrossBrowserTesting] -->

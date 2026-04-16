@@ -1,0 +1,35 @@
+Open Cart Framework
+
+1.Dependendies
+-- selenium
+-- testNg
+-- Apache oi & comms
+-- Log4j
+-- commons
+
+2. Folder Structure
+-- test/java -- pageOjects -- basePage
+                           -- Homepage
+                           -- Accounts Page
+                           --
+             -- testCases -- BaseClass
+                          -- Test case 1
+                          -- Test case 2 
+                          --
+             -- utilities
+-- test/resources -- 
+-- logs 
+-- screenshots 
+-- Reports 
+-- testData
+-- Pom.xml             
+            
+3. Adding log4j for logs reports
+-- Logging -record all events in form of text
+   -- Log levels -All < Trace < Debug < Info < Warn < Error < fatal < Off
+   -- Appenders -- where is generate the logs (console / files)
+                -- Loggers - what type of logs generate 
+4. creating Xml file for cross browser testing and parallen testing
+5. creating config file under resources -all datas required for testing
+  
+	

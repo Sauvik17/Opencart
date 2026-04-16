@@ -1,0 +1,95 @@
+selenium-automation-framework
+│
+├── src
+│
+│   ├── main
+│   │   ├── java
+│   │   │
+│   │   ├── base
+│   │   │     ├── BaseTest.java
+│   │   │     └── BasePage.java
+│   │   │
+│   │   ├── driver
+│   │   │     ├── DriverFactory.java
+│   │   │     └── DriverManager.java
+│   │   │
+│   │   ├── pages
+│   │   │     ├── LoginPage.java
+│   │   │     ├── DashboardPage.java
+│   │   │     ├── PIMPage.java
+│   │   │     ├── AdminPage.java
+│   │   │     └── LeavePage.java
+│   │   │
+│   │   ├── components
+│   │   │     ├── HeaderComponent.java
+│   │   │     └── MenuComponent.java
+│   │   │
+│   │   ├── utilities
+│   │   │     ├── ConfigReader.java
+│   │   │     ├── ExcelUtil.java
+│   │   │     ├── JsonUtil.java
+│   │   │     ├── WaitUtil.java
+│   │   │     ├── ScreenshotUtil.java
+│   │   │     ├── JavaScriptUtil.java
+│   │   │     └── RetryAnalyzer.java
+│   │   │
+│   │   ├── constants
+│   │   │     └── FrameworkConstants.java
+│   │   │
+│   │   ├── enums
+│   │   │     └── BrowserType.java
+│   │   │
+│   │   └── reporting
+│   │         ├── ExtentManager.java
+│   │         └── ExtentLogger.java
+│   │
+│   └── resources
+│        ├── config
+│        │     └── config.properties
+│        │
+│        ├── testdata
+│        │     ├── LoginData.xlsx
+│        │     └── EmployeeData.json
+│        │
+│        └── log4j2.xml
+│
+│
+├── src/test
+│   │
+│   ├── java
+│   │   ├── tests
+│   │   │     ├── LoginTests.java
+│   │   │     ├── EmployeeTests.java
+│   │   │     ├── LeaveTests.java
+│   │   │     └── AdminTests.java
+│   │   │
+│   │   ├── scenarios
+│   │   │     ├── LoginScenarios.java
+│   │   │     └── EmployeeScenarios.java
+│   │   │
+│   │   └── listeners
+│   │         ├── TestListener.java
+│   │         └── AnnotationTransformer.java
+│
+│   └── resources
+│         └── testng.xml
+│
+│
+├── reports
+│   ├── extent-report
+│   └── screenshots
+│
+├── logs
+│   └── automation.log
+│
+├── drivers
+│   ├── chromedriver
+│   └── geckodriver
+│
+├── ci-cd
+│   ├── Jenkinsfile
+│   └── github-actions.yml
+│
+├── pom.xml
+│
+└── README.md

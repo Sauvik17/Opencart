@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="warn">
+	<Properties>
+		<Property name="basePath">D:/Eclipse/OpenCart/logs</Property>
+	</Properties>
+
+	<Appenders>
+		<File name="FileLogger"
+			fileName="${basePath}/application.log"
+			append="true">
+
+			<PatternLayout
+				pattern="%d{yyyy-MM-dd HH:mm:ss} %-5p %c{1}:%L - %m%n" />
+
+		</File>
+		<!-- Console appender configuration -->
+		<Console name="console" target="SYSTEM_OUT">
+			<PatternLayout
+				pattern="%d{yyyy-MM-dd HH:mm:ss} %-5p %c{1}:%L - %m%n" />
+		</Console>
+	</Appenders>
+	<Loggers>
+		<Root level="Info" additivity="false">
+			<Appender-ref ref="FileLogger" />
+		</Root>
+	</Loggers>
+</Configuration>

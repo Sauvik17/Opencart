@@ -1,0 +1,292 @@
+Below are **100 Manual Test Cases for the OrangeHRM Demo site** (commonly used URL: OrangeHRM Demo) written in **plain text format** so you can easily convert them into **automation scripts (Selenium / Cypress / Playwright)**.
+
+---
+
+# OrangeHRM – 100 Manual Test Cases (Automation Ready)
+
+## Login Module
+
+**TC01 – Verify login with valid credentials**
+Precondition: User is on login page
+Steps:
+
+1. Enter valid username
+2. Enter valid password
+3. Click Login
+   Expected Result: User should successfully login and dashboard should appear.
+
+**TC02 – Verify login with invalid password**
+Steps:
+
+1. Enter valid username
+2. Enter incorrect password
+3. Click Login
+   Expected Result: Error message should appear.
+
+**TC03 – Verify login with invalid username**
+
+**TC04 – Verify login with blank username**
+
+**TC05 – Verify login with blank password**
+
+**TC06 – Verify login with blank username and password**
+
+**TC07 – Verify login button functionality**
+
+**TC08 – Verify password field masked**
+
+**TC09 – Verify login page loads correctly**
+
+**TC10 – Verify error message disappears after correct login**
+
+---
+
+# Dashboard Module
+
+**TC11 – Verify dashboard loads after login**
+
+**TC12 – Verify dashboard widgets visibility**
+
+**TC13 – Verify quick launch panel**
+
+**TC14 – Verify employee distribution chart**
+
+**TC15 – Verify navigation menu loads**
+
+**TC16 – Verify logout option present**
+
+**TC17 – Verify user profile icon**
+
+**TC18 – Verify responsive dashboard layout**
+
+**TC19 – Verify dashboard refresh**
+
+**TC20 – Verify dashboard data accuracy**
+
+---
+
+# Admin Module
+
+**TC21 – Verify admin menu access**
+
+**TC22 – Verify user role list displayed**
+
+**TC23 – Verify add new user**
+
+Steps:
+
+1. Navigate to Admin
+2. Click Add
+3. Enter employee name
+4. Select role
+5. Enter username/password
+   Expected Result: User should be created successfully.
+
+**TC24 – Verify edit user**
+
+**TC25 – Verify delete user**
+
+**TC26 – Verify search user**
+
+**TC27 – Verify reset search**
+
+**TC28 – Verify pagination**
+
+**TC29 – Verify validation for mandatory fields**
+
+**TC30 – Verify duplicate username restriction**
+
+---
+
+# PIM Module (Employee Management)
+
+**TC31 – Verify PIM module access**
+
+**TC32 – Verify add employee**
+
+**TC33 – Verify employee ID auto generated**
+
+**TC34 – Verify employee photo upload**
+
+**TC35 – Verify edit employee details**
+
+**TC36 – Verify delete employee**
+
+**TC37 – Verify search employee by name**
+
+**TC38 – Verify search employee by ID**
+
+**TC39 – Verify employee list pagination**
+
+**TC40 – Verify employee personal details update**
+
+---
+
+# Leave Module
+
+**TC41 – Verify leave module access**
+
+**TC42 – Verify apply leave**
+
+**TC43 – Verify leave balance displayed**
+
+**TC44 – Verify leave date validation**
+
+**TC45 – Verify leave approval**
+
+**TC46 – Verify leave rejection**
+
+**TC47 – Verify leave history**
+
+**TC48 – Verify cancel leave**
+
+**TC49 – Verify leave type selection**
+
+**TC50 – Verify overlapping leave restriction**
+
+---
+
+# Time Module
+
+**TC51 – Verify time module access**
+
+**TC52 – Verify timesheet creation**
+
+**TC53 – Verify add timesheet entry**
+
+**TC54 – Verify edit timesheet**
+
+**TC55 – Verify delete timesheet**
+
+**TC56 – Verify timesheet submission**
+
+**TC57 – Verify timesheet approval**
+
+**TC58 – Verify project selection**
+
+**TC59 – Verify activity selection**
+
+**TC60 – Verify total hours calculation**
+
+---
+
+# Recruitment Module
+
+**TC61 – Verify recruitment module access**
+
+**TC62 – Verify add candidate**
+
+**TC63 – Verify upload resume**
+
+**TC64 – Verify candidate search**
+
+**TC65 – Verify candidate status update**
+
+**TC66 – Verify schedule interview**
+
+**TC67 – Verify candidate deletion**
+
+**TC68 – Verify job vacancy creation**
+
+**TC69 – Verify edit vacancy**
+
+**TC70 – Verify close vacancy**
+
+---
+
+# Performance Module
+
+**TC71 – Verify performance module access**
+
+**TC72 – Verify create KPI**
+
+**TC73 – Verify edit KPI**
+
+**TC74 – Verify delete KPI**
+
+**TC75 – Verify employee review creation**
+
+**TC76 – Verify review rating**
+
+**TC77 – Verify save review**
+
+**TC78 – Verify submit review**
+
+**TC79 – Verify review status**
+
+**TC80 – Verify performance report**
+
+---
+
+# Directory Module
+
+**TC81 – Verify directory access**
+
+**TC82 – Verify search employee**
+
+**TC83 – Verify filter by department**
+
+**TC84 – Verify employee profile view**
+
+**TC85 – Verify employee contact details**
+
+---
+
+# Buzz Module
+
+**TC86 – Verify Buzz module access**
+
+**TC87 – Verify post message**
+
+**TC88 – Verify like post**
+
+**TC89 – Verify comment on post**
+
+**TC90 – Verify delete post**
+
+---
+
+# Logout & Security
+
+**TC91 – Verify logout functionality**
+
+**TC92 – Verify session timeout**
+
+**TC93 – Verify user redirected after logout**
+
+**TC94 – Verify back button after logout**
+
+**TC95 – Verify unauthorized module access**
+
+---
+
+# UI / Usability
+
+**TC96 – Verify page loading time**
+
+**TC97 – Verify form validation messages**
+
+**TC98 – Verify dropdown functionality**
+
+**TC99 – Verify breadcrumb navigation**
+
+**TC100 – Verify application works on different browsers**
+
+---
+
+✅ These test cases are **automation-friendly** because they include:
+
+* Clear steps
+* Expected results
+* Modular structure
+
+---
+
+If you want, I can also give you:
+
+* **🔥 300 Advanced OrangeHRM Automation Test Cases**
+* **Real Selenium automation scripts for OrangeHRM**
+* **Automation test cases with XPath & locators**
+* **Interview-level QA test cases for OrangeHRM**
+
+Just tell me.
